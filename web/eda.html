@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khảo sát dữ liệu (EDA)</title>
+  <link rel="stylesheet" href="/style.css?v=26">
+  <link rel="stylesheet" href="/eda.css?v=26">
+  <script src="/common.js?v=26" defer></script>
+  <script src="/eda.js?v=26" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <h1>Phân loại rác từ hình ảnh</h1>
+      <nav aria-label="Trang">
+        <a href="/">Nhận dạng</a>
+        <a href="/eda.html" aria-current="page">Khảo sát dữ liệu</a>
+      </nav>
+    </header>
+
+    <main>
+      <p class="message" id="eda-message" role="status">Đang tải số liệu…</p>
+
+      <div id="eda-content" hidden>
+        <section>
+          <h2>Số lượng ảnh</h2>
+          <p id="count-lead"></p>
+          <table class="grid chart" id="count-chart"></table>
+        </section>
+
+        <section>
+          <h2>Ảnh mẫu</h2>
+          <p><label for="sample-choice">Loại rác:</label> <select id="sample-choice"></select></p>
+          <div class="samples" id="samples" aria-live="polite"></div>
+        </section>
+
+        <section>
+          <h2>Kích thước ảnh</h2>
+          <table class="grid chart" id="size-table"></table>
+        </section>
+
+        <section>
+          <h2>Màu sắc</h2>
+          <p>Tỷ lệ các màu trong ảnh của từng loại, tính cả nền.</p>
+          <table class="grid chart" id="color-chart"></table>
+        </section>
+
+        <section>
+          <h2>Độ sáng</h2>
+          <p>Số ảnh theo độ sáng trung bình, từ 0 (đen) đến 100 (trắng).</p>
+          <div class="histogram" id="brightness-chart"></div>
+        </section>
+
+        <section id="copy-section">
+          <h2>Ảnh trùng lặp</h2>
+          <p id="copy-lead"></p>
+          <div class="pictures" id="copies"></div>
+        </section>
+
+        <section>
+          <h2>Kết luận</h2>
+          <table class="grid">
+            <thead><tr><th scope="col">Đặc điểm dữ liệu</th><th scope="col">Cách xử lý</th></tr></thead>
+            <tbody>
+              <tr><td>Số ảnh giữa các loại khá cân bằng</td><td>Chia tập theo từng loại, dùng trọng số lớp</td></tr>
+              <tr><td>Kích thước ảnh không đồng đều</td><td>Thu về 128×128, giữ tỷ lệ, đệm viền xám</td></tr>
+              <tr><td>Một số loại có màu đặc trưng</td><td>Dùng histogram màu toàn ảnh và theo từng vùng</td></tr>
+              <tr><td>Nhiều loại có màu gần giống nhau</td><td>Dùng thêm đặc trưng cạnh (HOG) và kết cấu bề mặt (LBP)</td></tr>
+              <tr><td>Độ sáng không đều, ít ảnh tối</td><td>Đổi ngẫu nhiên độ sáng, tương phản và màu khi huấn luyện</td></tr>
+              <tr><td>Có ảnh trùng giữa train và test</td><td>Bỏ các ảnh đó khỏi train</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

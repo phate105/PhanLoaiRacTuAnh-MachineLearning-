@@ -1,0 +1,3211 @@
+{
+ "total": 8407,
+ "broken": [],
+ "splits": {
+  "train": 5881,
+  "val": 1256,
+  "test": 1270
+ },
+ "formats": {
+  "JPEG": 8392,
+  "PNG": 15
+ },
+ "classes": [
+  {
+   "key": "cardboard",
+   "count": 893,
+   "train": 625,
+   "val": 133,
+   "test": 135,
+   "shapes": {
+    "square": 44.9,
+    "landscape": 53.4,
+    "portrait": 1.7
+   },
+   "top_size": {
+    "width": 524,
+    "height": 524,
+    "count": 305
+   },
+   "brightness": [
+    58.2,
+    62.2,
+    69.5
+   ],
+   "saturation": [
+    15.9,
+    22.9,
+    33.4
+   ],
+   "detail": [
+    1.6,
+    2.1,
+    2.7
+   ],
+   "colors": {
+    "red": 2.2,
+    "orange": 41.6,
+    "green": 0.9,
+    "blue": 7.8,
+    "white": 26.0,
+    "gray": 20.2,
+    "dark": 1.3
+   },
+   "samples": [
+    {
+     "src": "/eda/images/cardboard-1.jpg",
+     "file": "cardboard581.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-2.jpg",
+     "file": "Cardboard_248.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-3.jpg",
+     "file": "Cardboard_13.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-4.jpg",
+     "file": "cardboard739.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-5.jpg",
+     "file": "Cardboard_59.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-6.jpg",
+     "file": "Cardboard_432.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-7.jpg",
+     "file": "Cardboard_404.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-8.jpg",
+     "file": "Cardboard_284.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-9.jpg",
+     "file": "cardboard734.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-10.jpg",
+     "file": "Cardboard_233.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-11.jpg",
+     "file": "cardboard641.jpg"
+    },
+    {
+     "src": "/eda/images/cardboard-12.jpg",
+     "file": "cardboard738.jpg"
+    }
+   ]
+  },
+  {
+   "key": "e-waste",
+   "count": 993,
+   "train": 695,
+   "val": 148,
+   "test": 150,
+   "shapes": {
+    "square": 100.0,
+    "landscape": 0.0,
+    "portrait": 0.0
+   },
+   "top_size": {
+    "width": 150,
+    "height": 150,
+    "count": 993
+   },
+   "brightness": [
+    43.0,
+    55.4,
+    70.0
+   ],
+   "saturation": [
+    4.9,
+    14.1,
+    26.5
+   ],
+   "detail": [
+    2.7,
+    3.4,
+    4.3
+   ],
+   "colors": {
+    "red": 5.6,
+    "orange": 12.3,
+    "green": 3.5,
+    "blue": 6.2,
+    "white": 31.3,
+    "gray": 22.9,
+    "dark": 18.2
+   },
+   "samples": [
+    {
+     "src": "/eda/images/e-waste-1.jpg",
+     "file": "pcb_32.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-2.jpg",
+     "file": "Mobile_32.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-3.jpg",
+     "file": "battery_54.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-4.jpg",
+     "file": "Microwave_187.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-5.jpg",
+     "file": "Microwave_180.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-6.jpg",
+     "file": "Mobile_67.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-7.jpg",
+     "file": "Player_263.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-8.jpg",
+     "file": "Player_41.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-9.jpg",
+     "file": "pcb_234.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-10.jpg",
+     "file": "Microwave_175.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-11.jpg",
+     "file": "pcb_63.jpg"
+    },
+    {
+     "src": "/eda/images/e-waste-12.jpg",
+     "file": "Player_225.jpg"
+    }
+   ]
+  },
+  {
+   "key": "glass",
+   "count": 948,
+   "train": 663,
+   "val": 142,
+   "test": 143,
+   "shapes": {
+    "square": 37.1,
+    "landscape": 47.3,
+    "portrait": 15.6
+   },
+   "top_size": {
+    "width": 512,
+    "height": 384,
+    "count": 278
+   },
+   "brightness": [
+    61.4,
+    67.4,
+    78.3
+   ],
+   "saturation": [
+    8.8,
+    15.4,
+    23.6
+   ],
+   "detail": [
+    1.5,
+    2.1,
+    3.1
+   ],
+   "colors": {
+    "red": 3.2,
+    "orange": 10.2,
+    "green": 7.6,
+    "blue": 5.6,
+    "white": 44.6,
+    "gray": 25.6,
+    "dark": 3.1
+   },
+   "samples": [
+    {
+     "src": "/eda/images/glass-1.jpg",
+     "file": "white-glass211.jpg"
+    },
+    {
+     "src": "/eda/images/glass-2.jpg",
+     "file": "green-glass600.jpg"
+    },
+    {
+     "src": "/eda/images/glass-3.jpg",
+     "file": "white-glass157.jpg"
+    },
+    {
+     "src": "/eda/images/glass-4.jpg",
+     "file": "green-glass31.jpg"
+    },
+    {
+     "src": "/eda/images/glass-5.jpg",
+     "file": "glass330.jpg"
+    },
+    {
+     "src": "/eda/images/glass-6.jpg",
+     "file": "brown-glass339.jpg"
+    },
+    {
+     "src": "/eda/images/glass-7.jpg",
+     "file": "glass42.jpg"
+    },
+    {
+     "src": "/eda/images/glass-8.jpg",
+     "file": "green-glass42.jpg"
+    },
+    {
+     "src": "/eda/images/glass-9.jpg",
+     "file": "brown-glass48.jpg"
+    },
+    {
+     "src": "/eda/images/glass-10.jpg",
+     "file": "white-glass475.jpg"
+    },
+    {
+     "src": "/eda/images/glass-11.jpg",
+     "file": "white-glass637.jpg"
+    },
+    {
+     "src": "/eda/images/glass-12.jpg",
+     "file": "Glass_123.jpg"
+    }
+   ]
+  },
+  {
+   "key": "metal",
+   "count": 901,
+   "train": 630,
+   "val": 135,
+   "test": 136,
+   "shapes": {
+    "square": 60.4,
+    "landscape": 38.0,
+    "portrait": 1.7
+   },
+   "top_size": {
+    "width": 524,
+    "height": 524,
+    "count": 470
+   },
+   "brightness": [
+    58.5,
+    63.1,
+    67.8
+   ],
+   "saturation": [
+    4.8,
+    8.3,
+    16.4
+   ],
+   "detail": [
+    1.9,
+    2.4,
+    3.1
+   ],
+   "colors": {
+    "red": 3.1,
+    "orange": 5.8,
+    "green": 1.0,
+    "blue": 6.3,
+    "white": 25.5,
+    "gray": 54.1,
+    "dark": 4.2
+   },
+   "samples": [
+    {
+     "src": "/eda/images/metal-1.jpg",
+     "file": "metal594.jpg"
+    },
+    {
+     "src": "/eda/images/metal-2.jpg",
+     "file": "metal666.jpg"
+    },
+    {
+     "src": "/eda/images/metal-3.jpg",
+     "file": "Metal_35.jpg"
+    },
+    {
+     "src": "/eda/images/metal-4.jpg",
+     "file": "metal494.jpg"
+    },
+    {
+     "src": "/eda/images/metal-5.jpg",
+     "file": "Metal_746.jpg"
+    },
+    {
+     "src": "/eda/images/metal-6.jpg",
+     "file": "Metal_621.jpg"
+    },
+    {
+     "src": "/eda/images/metal-7.jpg",
+     "file": "Metal_536.jpg"
+    },
+    {
+     "src": "/eda/images/metal-8.jpg",
+     "file": "Metal_340.jpg"
+    },
+    {
+     "src": "/eda/images/metal-9.jpg",
+     "file": "Metal_44.jpg"
+    },
+    {
+     "src": "/eda/images/metal-10.jpg",
+     "file": "metal598.jpg"
+    },
+    {
+     "src": "/eda/images/metal-11.jpg",
+     "file": "Metal_617.jpg"
+    },
+    {
+     "src": "/eda/images/metal-12.jpg",
+     "file": "Metal_252.jpg"
+    }
+   ]
+  },
+  {
+   "key": "organic",
+   "count": 967,
+   "train": 676,
+   "val": 145,
+   "test": 146,
+   "shapes": {
+    "square": 43.2,
+    "landscape": 50.3,
+    "portrait": 6.5
+   },
+   "top_size": {
+    "width": 524,
+    "height": 524,
+    "count": 360
+   },
+   "brightness": [
+    49.7,
+    60.2,
+    65.8
+   ],
+   "saturation": [
+    14.7,
+    27.5,
+    45.2
+   ],
+   "detail": [
+    2.9,
+    4.0,
+    5.6
+   ],
+   "colors": {
+    "red": 10.9,
+    "orange": 26.2,
+    "green": 7.9,
+    "blue": 6.3,
+    "white": 19.3,
+    "gray": 25.4,
+    "dark": 4.0
+   },
+   "samples": [
+    {
+     "src": "/eda/images/organic-1.jpg",
+     "file": "Food Organics_309.jpg"
+    },
+    {
+     "src": "/eda/images/organic-2.jpg",
+     "file": "biological166.jpg"
+    },
+    {
+     "src": "/eda/images/organic-3.jpg",
+     "file": "Food Organics_316.jpg"
+    },
+    {
+     "src": "/eda/images/organic-4.jpg",
+     "file": "biological117.jpg"
+    },
+    {
+     "src": "/eda/images/organic-5.jpg",
+     "file": "organic_006661_photo.jpg"
+    },
+    {
+     "src": "/eda/images/organic-6.jpg",
+     "file": "Vegetation_84.jpg"
+    },
+    {
+     "src": "/eda/images/organic-7.jpg",
+     "file": "biological656.jpg"
+    },
+    {
+     "src": "/eda/images/organic-8.jpg",
+     "file": "Vegetation_309.jpg"
+    },
+    {
+     "src": "/eda/images/organic-9.jpg",
+     "file": "organic_004082_photo.jpg"
+    },
+    {
+     "src": "/eda/images/organic-10.jpg",
+     "file": "Food Organics_201.jpg"
+    },
+    {
+     "src": "/eda/images/organic-11.jpg",
+     "file": "biological947.jpg"
+    },
+    {
+     "src": "/eda/images/organic-12.jpg",
+     "file": "biological340.jpg"
+    }
+   ]
+  },
+  {
+   "key": "paper",
+   "count": 853,
+   "train": 597,
+   "val": 127,
+   "test": 129,
+   "shapes": {
+    "square": 35.6,
+    "landscape": 56.6,
+    "portrait": 7.7
+   },
+   "top_size": {
+    "width": 512,
+    "height": 384,
+    "count": 420
+   },
+   "brightness": [
+    57.9,
+    62.5,
+    68.7
+   ],
+   "saturation": [
+    8.7,
+    14.4,
+    20.3
+   ],
+   "detail": [
+    1.8,
+    2.9,
+    4.5
+   ],
+   "colors": {
+    "red": 4.6,
+    "orange": 9.5,
+    "green": 0.9,
+    "blue": 9.7,
+    "white": 26.4,
+    "gray": 45.8,
+    "dark": 3.0
+   },
+   "samples": [
+    {
+     "src": "/eda/images/paper-1.jpg",
+     "file": "paper485.jpg"
+    },
+    {
+     "src": "/eda/images/paper-2.jpg",
+     "file": "Paper_281.jpg"
+    },
+    {
+     "src": "/eda/images/paper-3.jpg",
+     "file": "paper185.jpg"
+    },
+    {
+     "src": "/eda/images/paper-4.jpg",
+     "file": "Paper_212.jpg"
+    },
+    {
+     "src": "/eda/images/paper-5.jpg",
+     "file": "paper512.jpg"
+    },
+    {
+     "src": "/eda/images/paper-6.jpg",
+     "file": "paper1000.jpg"
+    },
+    {
+     "src": "/eda/images/paper-7.jpg",
+     "file": "paper987.jpg"
+    },
+    {
+     "src": "/eda/images/paper-8.jpg",
+     "file": "paper647.jpg"
+    },
+    {
+     "src": "/eda/images/paper-9.jpg",
+     "file": "paper632.jpg"
+    },
+    {
+     "src": "/eda/images/paper-10.jpg",
+     "file": "paper162.jpg"
+    },
+    {
+     "src": "/eda/images/paper-11.jpg",
+     "file": "paper560.jpg"
+    },
+    {
+     "src": "/eda/images/paper-12.jpg",
+     "file": "Paper_380.jpg"
+    }
+   ]
+  },
+  {
+   "key": "plastic",
+   "count": 891,
+   "train": 623,
+   "val": 133,
+   "test": 135,
+   "shapes": {
+    "square": 57.8,
+    "landscape": 37.6,
+    "portrait": 4.6
+   },
+   "top_size": {
+    "width": 524,
+    "height": 524,
+    "count": 476
+   },
+   "brightness": [
+    59.5,
+    64.3,
+    68.4
+   ],
+   "saturation": [
+    5.8,
+    10.2,
+    23.4
+   ],
+   "detail": [
+    1.5,
+    1.9,
+    2.4
+   ],
+   "colors": {
+    "red": 1.2,
+    "orange": 4.3,
+    "green": 1.0,
+    "blue": 23.3,
+    "white": 24.2,
+    "gray": 44.5,
+    "dark": 1.5
+   },
+   "samples": [
+    {
+     "src": "/eda/images/plastic-1.jpg",
+     "file": "plastic557.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-2.jpg",
+     "file": "Plastic_23.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-3.jpg",
+     "file": "Plastic_176.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-4.jpg",
+     "file": "plastic477.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-5.jpg",
+     "file": "Plastic_533.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-6.jpg",
+     "file": "plastic687.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-7.jpg",
+     "file": "Plastic_649.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-8.jpg",
+     "file": "Plastic_247.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-9.jpg",
+     "file": "plastic851.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-10.jpg",
+     "file": "Plastic_543.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-11.jpg",
+     "file": "plastic96.jpg"
+    },
+    {
+     "src": "/eda/images/plastic-12.jpg",
+     "file": "Plastic_287.jpg"
+    }
+   ]
+  },
+  {
+   "key": "textile",
+   "count": 985,
+   "train": 689,
+   "val": 147,
+   "test": 149,
+   "shapes": {
+    "square": 14.5,
+    "landscape": 21.3,
+    "portrait": 64.2
+   },
+   "top_size": {
+    "width": 400,
+    "height": 533,
+    "count": 352
+   },
+   "brightness": [
+    45.5,
+    53.0,
+    60.2
+   ],
+   "saturation": [
+    12.3,
+    21.8,
+    34.8
+   ],
+   "detail": [
+    2.6,
+    3.2,
+    4.1
+   ],
+   "colors": {
+    "red": 13.5,
+    "orange": 18.8,
+    "green": 1.0,
+    "blue": 9.2,
+    "white": 19.1,
+    "gray": 28.5,
+    "dark": 9.8
+   },
+   "samples": [
+    {
+     "src": "/eda/images/textile-1.jpg",
+     "file": "clothes3345.jpg"
+    },
+    {
+     "src": "/eda/images/textile-2.jpg",
+     "file": "clothes2656.jpg"
+    },
+    {
+     "src": "/eda/images/textile-3.jpg",
+     "file": "clothes3831.jpg"
+    },
+    {
+     "src": "/eda/images/textile-4.jpg",
+     "file": "clothes5092.jpg"
+    },
+    {
+     "src": "/eda/images/textile-5.jpg",
+     "file": "shoes1806.jpg"
+    },
+    {
+     "src": "/eda/images/textile-6.jpg",
+     "file": "clothes3216.jpg"
+    },
+    {
+     "src": "/eda/images/textile-7.jpg",
+     "file": "clothes1825.jpg"
+    },
+    {
+     "src": "/eda/images/textile-8.jpg",
+     "file": "clothes3275.jpg"
+    },
+    {
+     "src": "/eda/images/textile-9.jpg",
+     "file": "clothes3142.jpg"
+    },
+    {
+     "src": "/eda/images/textile-10.jpg",
+     "file": "clothes2164.jpg"
+    },
+    {
+     "src": "/eda/images/textile-11.jpg",
+     "file": "clothes541.jpg"
+    },
+    {
+     "src": "/eda/images/textile-12.jpg",
+     "file": "clothes2607.jpg"
+    }
+   ]
+  },
+  {
+   "key": "trash",
+   "count": 976,
+   "train": 683,
+   "val": 146,
+   "test": 147,
+   "shapes": {
+    "square": 49.5,
+    "landscape": 46.3,
+    "portrait": 4.2
+   },
+   "top_size": {
+    "width": 524,
+    "height": 524,
+    "count": 239
+   },
+   "brightness": [
+    62.7,
+    68.8,
+    84.3
+   ],
+   "saturation": [
+    3.4,
+    8.5,
+    17.2
+   ],
+   "detail": [
+    1.6,
+    2.4,
+    3.4
+   ],
+   "colors": {
+    "red": 2.0,
+    "orange": 8.4,
+    "green": 1.3,
+    "blue": 6.5,
+    "white": 47.6,
+    "gray": 27.8,
+    "dark": 6.4
+   },
+   "samples": [
+    {
+     "src": "/eda/images/trash-1.jpg",
+     "file": "trash359.jpg"
+    },
+    {
+     "src": "/eda/images/trash-2.jpg",
+     "file": "trash31.jpg"
+    },
+    {
+     "src": "/eda/images/trash-3.jpg",
+     "file": "trash232.jpg"
+    },
+    {
+     "src": "/eda/images/trash-4.jpg",
+     "file": "Miscellaneous Trash_253.jpg"
+    },
+    {
+     "src": "/eda/images/trash-5.jpg",
+     "file": "trash137.jpg"
+    },
+    {
+     "src": "/eda/images/trash-6.jpg",
+     "file": "trash204.jpg"
+    },
+    {
+     "src": "/eda/images/trash-7.jpg",
+     "file": "Miscellaneous Trash_43.jpg"
+    },
+    {
+     "src": "/eda/images/trash-8.jpg",
+     "file": "battery848.jpg"
+    },
+    {
+     "src": "/eda/images/trash-9.jpg",
+     "file": "trash423.jpg"
+    },
+    {
+     "src": "/eda/images/trash-10.jpg",
+     "file": "battery124.jpg"
+    },
+    {
+     "src": "/eda/images/trash-11.jpg",
+     "file": "Miscellaneous Trash_416.jpg"
+    },
+    {
+     "src": "/eda/images/trash-12.jpg",
+     "file": "battery695.jpg"
+    }
+   ]
+  }
+ ],
+ "brightness_histogram": [
+  7,
+  24,
+  101,
+  343,
+  845,
+  1975,
+  3039,
+  998,
+  680,
+  395
+ ],
+ "duplicates": [
+  [
+   {
+    "file": "glass115.jpg",
+    "label": "glass",
+    "split": "train"
+   },
+   {
+    "file": "metal91.jpg",
+    "label": "metal",
+    "split": "test"
+   }
+  ],
+  [
+   {
+    "file": "glass389.jpg",
+    "label": "glass",
+    "split": "train"
+   },
+   {
+    "file": "plastic332.jpg",
+    "label": "plastic",
+    "split": "test"
+   }
+  ],
+  [
+   {
+    "file": "plastic152.jpg",
+    "label": "plastic",
+    "split": "train"
+   },
+   {
+    "file": "glass176.jpg",
+    "label": "glass",
+    "split": "test"
+   }
+  ]
+ ],
+ "augmented": {
+  "by_class": {
+   "e-waste": 397,
+   "trash": 97
+  },
+  "verified_copies": 26,
+  "conflicting_labels": 3,
+  "examples": [
+   [
+    {
+     "src": "/eda/images/copy-1-test.jpg",
+     "file": "aug_0_4982.jpeg",
+     "label": "e-waste",
+     "split": "test"
+    },
+    {
+     "src": "/eda/images/copy-1-train.jpg",
+     "file": "Microwave_125.jpg",
+     "label": "e-waste",
+     "split": "train"
+    }
+   ],
+   [
+    {
+     "src": "/eda/images/copy-2-test.jpg",
+     "file": "aug_0_3907.jpeg",
+     "label": "e-waste",
+     "split": "test"
+    },
+    {
+     "src": "/eda/images/copy-2-train.jpg",
+     "file": "Mouse_243.jpg",
+     "label": "e-waste",
+     "split": "train"
+    }
+   ],
+   [
+    {
+     "src": "/eda/images/copy-3-test.jpg",
+     "file": "aug_0_728.jpeg",
+     "label": "e-waste",
+     "split": "test"
+    },
+    {
+     "src": "/eda/images/copy-3-train.jpg",
+     "file": "Washing_Machine_202.jpg",
+     "label": "e-waste",
+     "split": "train"
+    }
+   ],
+   [
+    {
+     "src": "/eda/images/copy-4-test.jpg",
+     "file": "battery496.jpg",
+     "label": "trash",
+     "split": "test"
+    },
+    {
+     "src": "/eda/images/copy-4-train.jpg",
+     "file": "aug_0_4268.jpeg",
+     "label": "e-waste",
+     "split": "train"
+    }
+   ]
+  ]
+ },
+ "batteries": {
+  "trash": 368,
+  "e-waste": 44
+ },
+ "demo_images": [
+  {
+   "src": "/eda/images/demo-cardboard-038e8981.jpg",
+   "file": "cardboard603.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-039f2d32.jpg",
+   "file": "cardboard611.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-03c22a6e.jpg",
+   "file": "cardboard584.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-044c38c4.jpg",
+   "file": "Cardboard_443.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-07a1cbeb.jpg",
+   "file": "Cardboard_392.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-083f9d99.jpg",
+   "file": "Cardboard_290.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-09e8fc13.jpg",
+   "file": "cardboard415.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-0b97febb.jpg",
+   "file": "cardboard570.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-0d86836c.jpg",
+   "file": "cardboard859.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-0de1c792.jpg",
+   "file": "cardboard326.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-0e0c8242.jpg",
+   "file": "Cardboard_271.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-0ece157a.jpg",
+   "file": "cardboard408.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-0f5f694f.jpg",
+   "file": "cardboard140.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-101f1339.jpg",
+   "file": "cardboard499.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-1031dfdd.jpg",
+   "file": "Cardboard_116.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-11532a69.jpg",
+   "file": "cardboard665.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-1179e0d1.jpg",
+   "file": "cardboard304.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-12dc82eb.jpg",
+   "file": "cardboard477.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-15a3bd20.jpg",
+   "file": "cardboard29.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-15c8848d.jpg",
+   "file": "Cardboard_168.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-16651737.jpg",
+   "file": "cardboard707.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-16ea84c6.jpg",
+   "file": "cardboard6.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-1ccde0e3.jpg",
+   "file": "cardboard215.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-1e5f9c14.jpg",
+   "file": "cardboard334.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-1e7216d8.jpg",
+   "file": "cardboard85.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-1f119a91.jpg",
+   "file": "cardboard248.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-24b7404b.jpg",
+   "file": "cardboard414.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-28f0caa2.jpg",
+   "file": "cardboard40.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-291d3424.jpg",
+   "file": "cardboard404.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-29eb1edc.jpg",
+   "file": "cardboard641.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-2d71e02f.jpg",
+   "file": "Cardboard_420.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-309b79f2.jpg",
+   "file": "Cardboard_419.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-38c78334.jpg",
+   "file": "Cardboard_58.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-3a08d1ee.jpg",
+   "file": "cardboard749.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-3a9560ae.jpg",
+   "file": "cardboard473.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-3d4fdc5f.jpg",
+   "file": "cardboard247.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-3e9e9fc5.jpg",
+   "file": "cardboard373.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-3f639467.jpg",
+   "file": "Cardboard_225.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-412c0ebe.jpg",
+   "file": "cardboard251.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-450f10bd.jpg",
+   "file": "Cardboard_68.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-45765883.jpg",
+   "file": "cardboard259.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-4655aabd.jpg",
+   "file": "cardboard865.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-57c5f7c4.jpg",
+   "file": "cardboard464.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-592096f9.jpg",
+   "file": "Cardboard_267.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-5de278a0.jpg",
+   "file": "cardboard809.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-5f75a3c3.jpg",
+   "file": "cardboard333.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-6239d229.jpg",
+   "file": "cardboard640.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-6362fdf9.jpg",
+   "file": "cardboard578.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-643614e7.jpg",
+   "file": "cardboard704.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-cardboard-652e495f.jpg",
+   "file": "Cardboard_358.jpg",
+   "label": "cardboard"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-034b4214.jpg",
+   "file": "Mobile_249.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-03d8477b.jpg",
+   "file": "pcb_268.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-0dc32b7d.jpg",
+   "file": "Mouse_102.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-0e65fced.jpg",
+   "file": "Printer_1.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-0fed93f9.jpg",
+   "file": "Printer_268.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-1410aa23.jpg",
+   "file": "Washing_Machine_133.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-14ce8620.jpg",
+   "file": "battery_84.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-15ed1e92.jpg",
+   "file": "Keyboard_297.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-17650364.jpg",
+   "file": "Mobile_207.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-1bff3c0c.jpg",
+   "file": "Mouse_7.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-2296b545.jpg",
+   "file": "Keyboard_248.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-267febfd.jpg",
+   "file": "Printer_287.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-27d85030.jpg",
+   "file": "Mouse_134.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-291c02bb.jpg",
+   "file": "Keyboard_35.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-31f32d8d.jpg",
+   "file": "Mouse_184.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-32d67d18.jpg",
+   "file": "battery_201.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-33197e25.jpg",
+   "file": "Printer_104.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-376cc8b8.jpg",
+   "file": "Keyboard_186.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-37f1d046.jpg",
+   "file": "Mouse_196.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-3c574cf3.jpg",
+   "file": "Television_89.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-3de5cf1a.jpg",
+   "file": "Keyboard_183.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-4071d66f.jpg",
+   "file": "Keyboard_168.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-409e2af1.jpg",
+   "file": "Mouse_288.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-40a1497a.jpg",
+   "file": "Player_228.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-418279ec.jpg",
+   "file": "Keyboard_170.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-459b16e5.jpg",
+   "file": "Player_131.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-466e9b30.jpg",
+   "file": "Microwave_20.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-48315395.jpg",
+   "file": "pcb_274.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-4b894e26.jpg",
+   "file": "Mouse_257.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-4dbcc152.jpg",
+   "file": "Washing_Machine_164.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-55040b00.jpg",
+   "file": "Mobile_18.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-5a4d9566.jpg",
+   "file": "Washing_Machine_107.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-5a5920a1.jpg",
+   "file": "Mouse_222.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-62c332e2.jpg",
+   "file": "Player_163.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-6305a104.jpg",
+   "file": "Keyboard_72.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-660e2399.jpg",
+   "file": "pcb_167.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-685d8d61.jpg",
+   "file": "Keyboard_73.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-6945057d.jpg",
+   "file": "Mobile_48.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-699679be.jpg",
+   "file": "Printer_210.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-6e0da013.jpg",
+   "file": "Mobile_62.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-6efef7e5.jpg",
+   "file": "pcb_217.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-6f4fff7c.jpg",
+   "file": "Television_155.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-79d4cd9b.jpg",
+   "file": "Washing_Machine_299.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-7a327512.jpg",
+   "file": "Washing_Machine_231.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-7cc8c722.jpg",
+   "file": "Microwave_6.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-7e936ddf.jpg",
+   "file": "battery_230.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-825e6609.jpg",
+   "file": "battery_76.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-883e73cc.jpg",
+   "file": "Microwave_159.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-9072d23e.jpg",
+   "file": "Player_254.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-e-waste-981469a9.jpg",
+   "file": "Mouse_100.jpg",
+   "label": "e-waste"
+  },
+  {
+   "src": "/eda/images/demo-glass-0258171e.jpg",
+   "file": "brown-glass264.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-02db83b8.jpg",
+   "file": "Glass_399.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-05075706.jpg",
+   "file": "Glass_349.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-0917e97d.jpg",
+   "file": "white-glass503.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-09ba99d5.jpg",
+   "file": "white-glass554.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-09fe23a1.jpg",
+   "file": "Glass_387.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-0c20444d.jpg",
+   "file": "glass345.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-0c26ad7a.jpg",
+   "file": "green-glass197.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-0f4f9a0d.jpg",
+   "file": "glass242.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-103455ca.jpg",
+   "file": "white-glass599.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-10f9e780.jpg",
+   "file": "brown-glass201.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-11edc3b1.jpg",
+   "file": "brown-glass337.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-14f7e9c0.jpg",
+   "file": "Glass_298.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-18c79260.jpg",
+   "file": "brown-glass477.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-1a40bd40.jpg",
+   "file": "white-glass642.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-1eaf8f5e.jpg",
+   "file": "brown-glass38.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-21a84c61.jpg",
+   "file": "white-glass317.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-23257189.jpg",
+   "file": "glass105.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-23352962.jpg",
+   "file": "brown-glass250.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-2b88ffd1.jpg",
+   "file": "Glass_326.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-2c77b195.jpg",
+   "file": "brown-glass45.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-2cc5bf73.jpg",
+   "file": "brown-glass176.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-2f65a3d8.jpg",
+   "file": "white-glass74.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-30145262.jpg",
+   "file": "white-glass524.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-325a4666.jpg",
+   "file": "green-glass18.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-337c6a2b.jpg",
+   "file": "green-glass6.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-33944255.jpg",
+   "file": "white-glass251.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-378f2231.jpg",
+   "file": "white-glass142.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-379f0a12.jpg",
+   "file": "white-glass676.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-38e70e8d.jpg",
+   "file": "brown-glass44.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-3a8b2e9e.jpg",
+   "file": "Glass_125.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-3bffd366.jpg",
+   "file": "glass336.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-3d3eee18.jpg",
+   "file": "glass195.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-45f5fdfe.jpg",
+   "file": "white-glass260.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-4769258f.jpg",
+   "file": "brown-glass411.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-4e195c28.jpg",
+   "file": "green-glass57.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-50c92956.jpg",
+   "file": "glass17.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-51735742.jpg",
+   "file": "green-glass68.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-519eeb2c.jpg",
+   "file": "glass491.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-51ad4c2b.jpg",
+   "file": "Glass_52.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-52f2d1d4.jpg",
+   "file": "brown-glass328.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-54425166.jpg",
+   "file": "brown-glass179.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-54773d2c.jpg",
+   "file": "brown-glass289.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-583c384f.jpg",
+   "file": "green-glass536.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-58e1248d.jpg",
+   "file": "brown-glass525.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-5ab790ef.jpg",
+   "file": "brown-glass499.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-5b14fe1a.jpg",
+   "file": "Glass_389.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-5b380953.jpg",
+   "file": "white-glass535.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-5c73f9a0.jpg",
+   "file": "white-glass573.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-glass-63356684.jpg",
+   "file": "white-glass320.jpg",
+   "label": "glass"
+  },
+  {
+   "src": "/eda/images/demo-metal-045e641f.jpg",
+   "file": "metal199.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-072c2b1a.jpg",
+   "file": "metal644.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-0972ce36.jpg",
+   "file": "Metal_782.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-0b4a1301.jpg",
+   "file": "metal231.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-1b8f348b.jpg",
+   "file": "Metal_166.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-1e9af7fc.jpg",
+   "file": "Metal_94.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-1f788aef.jpg",
+   "file": "metal569.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-1f8379c5.jpg",
+   "file": "Metal_60.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-1f955a9c.jpg",
+   "file": "metal340.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-2023efff.jpg",
+   "file": "Metal_329.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-25aa7a5e.jpg",
+   "file": "Metal_214.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-2823ded7.jpg",
+   "file": "Metal_162.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-2b0b5ea8.jpg",
+   "file": "Metal_491.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-2d2c9656.jpg",
+   "file": "metal531.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-2e27359b.jpg",
+   "file": "Metal_568.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-2ed263b7.jpg",
+   "file": "metal502.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-33be0849.jpg",
+   "file": "metal44.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-378afd0f.jpg",
+   "file": "metal94.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-384ca79f.jpg",
+   "file": "Metal_64.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-3babb642.jpg",
+   "file": "Metal_752.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-3d147b6b.jpg",
+   "file": "Metal_142.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-44167a0b.jpg",
+   "file": "metal597.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-4b179d0e.jpg",
+   "file": "metal18.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-4ecf3006.jpg",
+   "file": "Metal_30.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-51460821.jpg",
+   "file": "Metal_237.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-51f8867d.jpg",
+   "file": "metal630.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-52add466.jpg",
+   "file": "metal653.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-533ec4c8.jpg",
+   "file": "metal606.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-54c32b24.jpg",
+   "file": "Metal_285.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-56577251.jpg",
+   "file": "Metal_778.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-5c65bf7f.jpg",
+   "file": "Metal_448.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-5c7709ce.jpg",
+   "file": "Metal_511.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-5f191c20.jpg",
+   "file": "Metal_613.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-6e4c3822.jpg",
+   "file": "Metal_280.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-6e9ac6bd.jpg",
+   "file": "Metal_641.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-6fd41721.jpg",
+   "file": "metal625.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-7017cc46.jpg",
+   "file": "Metal_57.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-72faf06d.jpg",
+   "file": "Metal_318.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-7563de85.jpg",
+   "file": "Metal_253.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-770f56d3.jpg",
+   "file": "metal755.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-7c3e0f74.jpg",
+   "file": "Metal_685.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-80ae3462.jpg",
+   "file": "metal471.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-80fcffcb.jpg",
+   "file": "Metal_39.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-82250f40.jpg",
+   "file": "Metal_569.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-83f89a61.jpg",
+   "file": "metal688.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-886a83fa.jpg",
+   "file": "metal409.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-8b6e6378.jpg",
+   "file": "Metal_155.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-902095b6.jpg",
+   "file": "Metal_455.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-939cdd13.jpg",
+   "file": "metal323.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-metal-96bc78ad.jpg",
+   "file": "metal183.jpg",
+   "label": "metal"
+  },
+  {
+   "src": "/eda/images/demo-organic-007738df.jpg",
+   "file": "Food Organics_306.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-00928f01.jpg",
+   "file": "biological918.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-02002d54.jpg",
+   "file": "biological691.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-05f8040f.jpg",
+   "file": "organic_000506_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-067b7f8e.jpg",
+   "file": "biological286.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-098ea4b5.jpg",
+   "file": "biological908.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-1007b37d.jpg",
+   "file": "organic_007264_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-17b72ed6.jpg",
+   "file": "organic_006002_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-1cc51a47.jpg",
+   "file": "organic_003108_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-1e407a99.jpg",
+   "file": "biological736.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2148b0cf.jpg",
+   "file": "biological225.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-21746eca.jpg",
+   "file": "biological464.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2556dbfe.jpg",
+   "file": "biological776.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2572d149.jpg",
+   "file": "Vegetation_164.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-274a7d6c.jpg",
+   "file": "organic_013265_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2a15e867.jpg",
+   "file": "biological764.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2acf643d.jpg",
+   "file": "biological488.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2b1006f4.jpg",
+   "file": "organic_012425_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2d1b39d6.jpg",
+   "file": "biological118.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2d80d08d.jpg",
+   "file": "Vegetation_345.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-2e522d07.jpg",
+   "file": "biological217.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-329dd578.jpg",
+   "file": "Food Organics_315.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-3b4e3d5b.jpg",
+   "file": "Food Organics_24.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-3db798fa.jpg",
+   "file": "biological180.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-4676c7f3.jpg",
+   "file": "biological636.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-470cc540.jpg",
+   "file": "biological612.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-475d1575.jpg",
+   "file": "biological692.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-4982060d.jpg",
+   "file": "biological585.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-49b25beb.jpg",
+   "file": "organic_003223_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-49dd141a.jpg",
+   "file": "Food Organics_258.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-4b562d26.jpg",
+   "file": "organic_009674_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-4f1a8a7f.jpg",
+   "file": "Vegetation_159.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-4ff02b44.jpg",
+   "file": "biological167.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-52fd1690.jpg",
+   "file": "Vegetation_62.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5379014c.jpg",
+   "file": "biological47.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-540e4f0e.jpg",
+   "file": "biological572.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-54c9a655.jpg",
+   "file": "biological625.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5aa5a875.jpg",
+   "file": "biological831.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5db0e429.jpg",
+   "file": "biological922.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5db39105.jpg",
+   "file": "biological522.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5edb706d.jpg",
+   "file": "organic_006088_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5fae12ee.jpg",
+   "file": "organic_001899_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-5fbeff42.jpg",
+   "file": "organic_010705_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-603d3392.jpg",
+   "file": "Vegetation_58.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-605a64ae.jpg",
+   "file": "Vegetation_403.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-649e272f.jpg",
+   "file": "Food Organics_94.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-64ffa804.jpg",
+   "file": "organic_010678_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-653ffe77.jpg",
+   "file": "organic_012391_photo.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-659fc0f6.jpg",
+   "file": "Vegetation_73.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-organic-65deb894.jpg",
+   "file": "Vegetation_47.jpg",
+   "label": "organic"
+  },
+  {
+   "src": "/eda/images/demo-paper-0c06a043.jpg",
+   "file": "paper329.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-0dd5eb69.jpg",
+   "file": "paper774.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-102882ff.jpg",
+   "file": "Paper_98.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-10f5689c.jpg",
+   "file": "paper457.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-13e70031.jpg",
+   "file": "paper194.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-1529495e.jpg",
+   "file": "Paper_315.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-162b742c.jpg",
+   "file": "paper201.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-16e92225.jpg",
+   "file": "paper1033.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-18191a13.jpg",
+   "file": "paper396.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-1833491c.jpg",
+   "file": "paper125.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-196c21df.jpg",
+   "file": "Paper_369.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-1a5f61e0.jpg",
+   "file": "paper397.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-1e6942d5.jpg",
+   "file": "Paper_288.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-2042369a.jpg",
+   "file": "Paper_52.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-229d0460.jpg",
+   "file": "Paper_167.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-236e97c4.jpg",
+   "file": "Paper_484.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-23f7337f.jpg",
+   "file": "paper402.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-2490b9c5.jpg",
+   "file": "Paper_28.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-270c4e6f.jpg",
+   "file": "paper315.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-277e3c46.jpg",
+   "file": "Paper_209.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-28ee023d.jpg",
+   "file": "paper614.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-2b545ad9.jpg",
+   "file": "paper962.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-2c9f83eb.jpg",
+   "file": "Paper_286.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-2d10a82d.jpg",
+   "file": "paper417.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-2d2fe321.jpg",
+   "file": "Paper_174.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-32eb9181.jpg",
+   "file": "paper78.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-37fd431a.jpg",
+   "file": "paper197.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-39b9d8ba.jpg",
+   "file": "paper1038.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-3a0021f0.jpg",
+   "file": "paper235.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-3e539ca5.jpg",
+   "file": "paper286.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-400ebfb6.jpg",
+   "file": "paper285.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-42795a0e.jpg",
+   "file": "paper50.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-4b4b8de3.jpg",
+   "file": "paper52.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-4d429715.jpg",
+   "file": "Paper_274.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-4ee4b2ee.jpg",
+   "file": "paper1017.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-55671bc4.jpg",
+   "file": "paper639.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-55d8ee86.jpg",
+   "file": "Paper_241.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-56c4ec38.jpg",
+   "file": "paper91.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-5ad3b275.jpg",
+   "file": "paper909.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-5b79295c.jpg",
+   "file": "Paper_34.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-5bc2dab0.jpg",
+   "file": "Paper_338.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-607f344b.jpg",
+   "file": "Paper_5.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-60bde5dd.jpg",
+   "file": "Paper_46.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-60d037d4.jpg",
+   "file": "paper573.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-61cb5abd.jpg",
+   "file": "paper435.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-62c08a1a.jpg",
+   "file": "Paper_106.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-64e7e123.jpg",
+   "file": "Paper_352.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-65261981.jpg",
+   "file": "paper519.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-65bee167.jpg",
+   "file": "paper335.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-paper-66bf5e3f.jpg",
+   "file": "paper252.jpg",
+   "label": "paper"
+  },
+  {
+   "src": "/eda/images/demo-plastic-0331a431.jpg",
+   "file": "Plastic_341.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-03def7e9.jpg",
+   "file": "Plastic_245.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-042a3631.jpg",
+   "file": "Plastic_864.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-042cc187.jpg",
+   "file": "Plastic_780.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-07d73764.jpg",
+   "file": "plastic685.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-099b5cce.jpg",
+   "file": "Plastic_817.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-0a15f486.jpg",
+   "file": "Plastic_561.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-0bcdb18f.jpg",
+   "file": "Plastic_316.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-0c38fe24.jpg",
+   "file": "plastic3.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-1444fd8a.jpg",
+   "file": "Plastic_653.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-1626d40a.jpg",
+   "file": "plastic629.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-16a471e0.jpg",
+   "file": "plastic484.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-1aa75633.jpg",
+   "file": "Plastic_369.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-1bb3fc59.jpg",
+   "file": "Plastic_73.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-1ff42372.jpg",
+   "file": "Plastic_320.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-20c30e39.jpg",
+   "file": "Plastic_582.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-2491285d.jpg",
+   "file": "Plastic_238.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-27562589.jpg",
+   "file": "Plastic_727.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-2e35b020.jpg",
+   "file": "Plastic_914.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-311f879f.jpg",
+   "file": "plastic101.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-32de4304.jpg",
+   "file": "Plastic_773.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-34e1abb3.jpg",
+   "file": "plastic602.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-35045b89.jpg",
+   "file": "plastic840.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-350dd2cd.jpg",
+   "file": "plastic33.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-368c2c50.jpg",
+   "file": "Plastic_87.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-396d98f1.jpg",
+   "file": "plastic594.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-3b0ba9a7.jpg",
+   "file": "Plastic_497.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-3dcf2c23.jpg",
+   "file": "Plastic_493.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-492f61ad.jpg",
+   "file": "Plastic_654.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-4daf86e7.jpg",
+   "file": "plastic300.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-4ed0b74d.jpg",
+   "file": "Plastic_783.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-50569051.jpg",
+   "file": "Plastic_318.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-52b7e5ea.jpg",
+   "file": "plastic643.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-56fe97eb.jpg",
+   "file": "plastic485.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-5814a2e1.jpg",
+   "file": "Plastic_47.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-5baeefa5.jpg",
+   "file": "Plastic_434.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-6020e0b5.jpg",
+   "file": "Plastic_143.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-606382b5.jpg",
+   "file": "Plastic_637.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-61ab2d39.jpg",
+   "file": "Plastic_349.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-62a95ae6.jpg",
+   "file": "Plastic_890.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-63a52ed5.jpg",
+   "file": "plastic700.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-693174c1.jpg",
+   "file": "plastic466.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-6aaba8ae.jpg",
+   "file": "Plastic_141.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-6b152e39.jpg",
+   "file": "plastic93.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-6cf9a20c.jpg",
+   "file": "Plastic_675.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-6e904b2e.jpg",
+   "file": "Plastic_123.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-7361ee52.jpg",
+   "file": "Plastic_737.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-7364fb98.jpg",
+   "file": "plastic401.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-7acfa03a.jpg",
+   "file": "Plastic_121.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-plastic-7bb75e1e.jpg",
+   "file": "Plastic_761.jpg",
+   "label": "plastic"
+  },
+  {
+   "src": "/eda/images/demo-textile-00468d89.jpg",
+   "file": "shoes1177.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-01d632a7.jpg",
+   "file": "Textile Trash_208.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-02119c06.jpg",
+   "file": "clothes2127.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-030725a2.jpg",
+   "file": "clothes3155.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-07e36aef.jpg",
+   "file": "clothes5258.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-084055e8.jpg",
+   "file": "shoes1322.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-08b9fb1e.jpg",
+   "file": "Textile Trash_130.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-0959f5c4.jpg",
+   "file": "clothes2637.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-0ae3024b.jpg",
+   "file": "clothes2022.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-0d1a7f97.jpg",
+   "file": "clothes2142.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-0dbbd5c9.jpg",
+   "file": "clothes3946.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-1025ad2d.jpg",
+   "file": "clothes4698.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-1137bcd0.jpg",
+   "file": "shoes732.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-12759801.jpg",
+   "file": "shoes609.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-14272f1e.jpg",
+   "file": "clothes1976.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-152d4a70.jpg",
+   "file": "clothes2117.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-15573a65.jpg",
+   "file": "clothes628.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-15ba56f9.jpg",
+   "file": "clothes1709.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-165d3517.jpg",
+   "file": "shoes68.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-16d329ed.jpg",
+   "file": "shoes1899.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-18f8de7f.jpg",
+   "file": "clothes4782.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-1926310d.jpg",
+   "file": "Textile Trash_37.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-1b2d19dc.jpg",
+   "file": "clothes1259.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-1cba66b1.jpg",
+   "file": "clothes751.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-22ba0d1c.jpg",
+   "file": "clothes4990.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-2318aec5.jpg",
+   "file": "clothes2686.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-274aa216.jpg",
+   "file": "shoes365.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-2822a97e.jpg",
+   "file": "clothes4497.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-2d98dc12.jpg",
+   "file": "clothes4980.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-2e88d091.jpg",
+   "file": "shoes1599.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-2fb023ee.jpg",
+   "file": "clothes230.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-300ad397.jpg",
+   "file": "clothes4201.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3222493c.jpg",
+   "file": "clothes537.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-32ed031b.jpg",
+   "file": "Textile Trash_120.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-37020a7d.jpg",
+   "file": "clothes1301.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-38580052.jpg",
+   "file": "clothes2615.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-38ae56c5.jpg",
+   "file": "clothes2744.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-393b046d.jpg",
+   "file": "clothes431.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3c0c1c04.jpg",
+   "file": "Textile Trash_72.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3d7f8209.jpg",
+   "file": "shoes289.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3e4e9686.jpg",
+   "file": "clothes133.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3ee3f6d5.jpg",
+   "file": "clothes1586.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3f3cae21.jpg",
+   "file": "shoes1787.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-3f48ead6.jpg",
+   "file": "clothes4952.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-4050ada1.jpg",
+   "file": "clothes2453.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-4114decd.jpg",
+   "file": "clothes3025.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-4187be1f.jpg",
+   "file": "shoes1550.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-4227424e.jpg",
+   "file": "Textile Trash_235.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-430b17b0.jpg",
+   "file": "clothes3332.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-textile-46f410d9.jpg",
+   "file": "clothes3801.jpg",
+   "label": "textile"
+  },
+  {
+   "src": "/eda/images/demo-trash-04dab49b.jpg",
+   "file": "battery276.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-05438d2d.jpg",
+   "file": "Miscellaneous Trash_386.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-08c340ab.jpg",
+   "file": "battery215.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-0a05bf76.jpg",
+   "file": "Miscellaneous Trash_144.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-0b6a29f7.jpg",
+   "file": "battery711.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-0d85aee6.jpg",
+   "file": "Miscellaneous Trash_243.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-0fec0bec.jpg",
+   "file": "trash685.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-10acabf0.jpg",
+   "file": "battery505.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-12e5797e.jpg",
+   "file": "Miscellaneous Trash_376.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-150108e7.jpg",
+   "file": "trash680.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-15cf1014.jpg",
+   "file": "trash224.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-16f017be.jpg",
+   "file": "Miscellaneous Trash_250.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-18dc9c13.jpg",
+   "file": "Miscellaneous Trash_94.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-1976cee7.jpg",
+   "file": "Miscellaneous Trash_268.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-19a25df5.jpg",
+   "file": "Miscellaneous Trash_342.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-1b8e4d0e.jpg",
+   "file": "battery478.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-1e3df2e8.jpg",
+   "file": "battery141.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-1f343397.jpg",
+   "file": "battery522.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-21636d84.jpg",
+   "file": "battery608.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-22513285.jpg",
+   "file": "battery576.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-25c94384.jpg",
+   "file": "trash490.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-2cdeda83.jpg",
+   "file": "Miscellaneous Trash_437.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-337d87f7.jpg",
+   "file": "Miscellaneous Trash_407.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-37296c93.jpg",
+   "file": "trash374.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-38dfe11a.jpg",
+   "file": "trash136.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-3ab2ae50.jpg",
+   "file": "battery895.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-3bf3be42.jpg",
+   "file": "battery889.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-3c6badf3.jpg",
+   "file": "Miscellaneous Trash_102.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-3d172406.jpg",
+   "file": "battery286.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-3efcc6b1.jpg",
+   "file": "trash112.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-3f429c15.jpg",
+   "file": "battery937.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-40a35a75.jpg",
+   "file": "Miscellaneous Trash_345.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-42608f39.jpg",
+   "file": "battery613.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-44ca1799.jpg",
+   "file": "battery573.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-472978f5.jpg",
+   "file": "trash486.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-48e8e5c0.jpg",
+   "file": "trash241.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-4b131ea0.jpg",
+   "file": "battery655.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-4f9ef15d.jpg",
+   "file": "trash380.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-63887854.jpg",
+   "file": "Miscellaneous Trash_429.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-65af3423.jpg",
+   "file": "trash461.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-67f31cfd.jpg",
+   "file": "Miscellaneous Trash_344.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-6a4733ad.jpg",
+   "file": "trash150.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-6c3e8e40.jpg",
+   "file": "battery915.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-6e7b76da.jpg",
+   "file": "battery934.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-70bc3b58.jpg",
+   "file": "trash115.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-70d45e97.jpg",
+   "file": "battery95.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-70ea2cc8.jpg",
+   "file": "Miscellaneous Trash_281.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-720069d2.jpg",
+   "file": "Miscellaneous Trash_235.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-72c58632.jpg",
+   "file": "Miscellaneous Trash_211.jpg",
+   "label": "trash"
+  },
+  {
+   "src": "/eda/images/demo-trash-72daf32d.jpg",
+   "file": "trash22.jpg",
+   "label": "trash"
+  }
+ ],
+ "frame_only": {
+  "size": 41.3,
+  "ratio": 30.6,
+  "baseline": 11.8
+ }
+}

@@ -1,0 +1,45 @@
+/* Trang khảo sát dữ liệu. */
+section + section { margin-top: 32px; }
+
+.chart { table-layout: fixed; }
+.chart .col-name { width: 130px; }
+.chart .col-num { width: 84px; }
+.chart th, .chart td { padding: 6px 12px; vertical-align: middle; }
+.chart tbody th { font-weight: 400; }
+.chart thead th, .chart .num { text-align: right; }
+.chart thead th:first-child, .chart thead .bar-head { text-align: left; }
+.bar-line { display: flex; align-items: center; gap: 8px; }
+.bar { height: 8px; border-radius: 2px; background: #444; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 2px 16px; font-weight: 400; }
+.legend i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 25%); }
+.stack { display: flex; gap: 2px; height: 20px; }
+.stack span { flex-basis: 0; min-width: 0; overflow: hidden; border-radius: 2px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 15%); font-size: 12px; line-height: 20px; text-align: center; }
+
+.histogram { padding: 14px 14px 8px; border: 1px solid var(--line); border-radius: 4px; }
+.columns-plot { display: flex; gap: 3px; height: 200px; padding-top: 20px; border-bottom: 1px solid var(--control); }
+.columns-plot > div { display: flex; flex: 1 1 0; flex-direction: column; justify-content: flex-end; min-width: 0; font-size: 13px; text-align: center; }
+.columns-plot > div > span { margin: -20px 0 2px; line-height: 18px; }
+.columns-plot > div > div { flex: 0 0 auto; border-radius: 2px 2px 0 0; background: #444; }
+.axis { display: flex; justify-content: space-between; margin: 4px -14px 0; color: var(--ink-2); font-size: 13px; }
+.axis span { width: 28px; text-align: center; }
+
+/* Ảnh rác điện tử chỉ có 150×150, nên không phóng quá cỡ đó. */
+.samples { display: grid; grid-template-columns: repeat(6, minmax(0, 150px)); justify-content: space-between; gap: 8px; }
+.samples img { display: block; width: 100%; aspect-ratio: 1; border: 1px solid var(--line); border-radius: 4px; object-fit: contain; }
+
+.pictures { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.pair { display: flex; gap: 4px; }
+.pair figure { margin: 0; }
+.pair img { display: block; width: 104px; height: 104px; border: 1px solid var(--line); border-radius: 4px; object-fit: cover; }
+.pair figcaption { margin-top: 2px; color: var(--ink-2); font-size: 13px; text-align: center; }
+
+@media (max-width: 760px) {
+  .samples { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pictures { justify-content: flex-start; }
+  .legend { gap: 0 10px; }
+  .columns-plot > div { font-size: 11px; }
+  .chart th, .chart td { padding: 6px; font-size: 13px; }
+  .chart .col-name { width: 92px; }
+  .chart .col-num { width: 48px; }
+}

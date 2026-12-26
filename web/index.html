@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phân loại rác từ hình ảnh</title>
+  <link rel="stylesheet" href="/style.css?v=26">
+  <script src="/common.js?v=26" defer></script>
+  <script src="/app.js?v=26" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <h1>Phân loại rác từ hình ảnh</h1>
+      <nav aria-label="Trang">
+        <a href="/" aria-current="page">Nhận dạng</a>
+        <a href="/eda.html">Khảo sát dữ liệu</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="buttons" id="pick-actions">
+        <button type="button" id="choose">Chọn ảnh</button>
+        <button type="button" id="open-camera">Dùng camera</button>
+        <div class="split" id="demo-box" hidden>
+          <button type="button" id="demo">Lấy ảnh thử</button>
+          <select id="demo-class" aria-label="Loại ảnh thử"></select>
+        </div>
+      </div>
+      <div class="buttons" id="camera-actions" hidden>
+        <button type="button" id="capture" disabled>Chụp</button>
+        <button type="button" id="close-camera">Tắt camera</button>
+      </div>
+      <input id="image-input" type="file" accept="image/*" hidden>
+
+      <div class="columns">
+        <div class="viewer" id="viewer">
+          <p id="viewer-hint">Chọn ảnh hoặc kéo ảnh thả vào đây.</p>
+          <img id="preview" alt="Ảnh cần nhận dạng" hidden>
+          <video id="video" autoplay playsinline muted hidden></video>
+        </div>
+
+        <section class="box" aria-live="polite">
+          <h2>Kết quả</h2>
+          <div class="notice" id="notice">
+            <p id="message"></p>
+            <button type="button" id="retry" hidden>Thử lại</button>
+          </div>
+          <dl id="result" hidden>
+            <div><dt>Loại rác</dt><dd id="best-name"></dd></div>
+            <div><dt>Độ tin cậy</dt><dd id="best-score"></dd></div>
+            <div class="truth"><dt>Nhãn thật</dt><dd id="truth"></dd></div>
+            <div class="truth"><dt>Đánh giá</dt><dd id="verdict"></dd></div>
+          </dl>
+        </section>
+      </div>
+
+      <section class="box">
+        <h2>Tổng quan 9 loại</h2>
+        <div class="column-chart" id="scores"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Môi trường Python
+.venv/
+__pycache__/
+*.pyc
+
+# Bộ dữ liệu (khoảng 400 MB), tải riêng rồi đặt vào thư mục này
+new-dataset-trash-type-v2/
+
+# Trình soạn thảo và hệ điều hành
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
