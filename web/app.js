@@ -5,6 +5,7 @@ const EMPTY = 'Chưa có ảnh.';
 const viewer = byId('viewer');
 const preview = byId('preview');
 const video = byId('video');
+const guide = byId('guide');
 const imageInput = byId('image-input');
 const message = byId('message');
 const retry = byId('retry');
@@ -57,6 +58,7 @@ function showResult(predictions, label) {
 function updateViewer() {
   const live = !!stream && !frozen;
   video.hidden = !live;
+  guide.hidden = !live;
   preview.hidden = live || !current;
   byId('viewer-hint').hidden = live || !!current;
   byId('capture').textContent = frozen ? 'Chụp lại' : 'Chụp';
@@ -150,7 +152,7 @@ async function openCamera() {
   byId('open-camera').disabled = true;
   try {
     stream = await navigator.mediaDevices.getUserMedia({
-      video: { facingMode: { ideal: 'environment' } },
+      video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 }, height: { ideal: 720 } },
       audio: false
     });
     video.srcObject = stream;
@@ -168,7 +170,7 @@ async function openCamera() {
 function waitForCapture() {
   request?.abort();
   request = null;
-  showMessage('Đưa món rác vào giữa khung rồi bấm Chụp.');
+  showMessage('Đưa món rác lại gần cho gần đầy ô vuông rồi bấm Chụp. Nền phía sau càng trơn càng dễ đoán đúng.');
 }
 
 function closeCamera() {
@@ -189,12 +191,16 @@ function retake() {
   video.play().catch(() => {});
 }
 
+// Chỉ lấy phần trong khung ngắm: mô hình nhìn cả ảnh nên tay và căn phòng phía sau dễ làm nó đoán sai.
 function capture() {
   if (!video.videoWidth) return;
+  const { videoWidth: width, videoHeight: height } = video;
+  // Video phủ kín khung (object-fit: cover) và khung ngắm nằm chính giữa.
+  const scale = Math.max(video.clientWidth / width, video.clientHeight / height);
+  const side = Math.round(guide.clientWidth / scale);
   const canvas = document.createElement('canvas');
-  canvas.width = video.videoWidth;
-  canvas.height = video.videoHeight;
-  canvas.getContext('2d').drawImage(video, 0, 0);
+  canvas.width = canvas.height = side;
+  canvas.getContext('2d').drawImage(video, (width - side) / 2, (height - side) / 2, side, side, 0, 0, side, side);
   canvas.toBlob(blob => {
     if (blob) useImage(blob, 'camera.jpg');
     else showMessage('Không chụp được ảnh. Hãy thử lại.', { error: true });

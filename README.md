@@ -9,6 +9,7 @@ Mô hình là mạng nơ-ron nhiều lớp (MLP) học trên các đặc trưng 
 ## Tính năng
 
 - Nhận dạng ảnh tải lên, ảnh kéo thả hoặc ảnh chụp từ camera.
+- Camera có khung ngắm vuông, chỉ phần trong khung được đem đi nhận dạng.
 - Hiển thị loại rác, độ tin cậy và xác suất của cả 9 loại.
 - Có sẵn 450 ảnh thử lấy từ tập kiểm tra, kèm nhãn thật để đối chiếu.
 - Trang khảo sát dữ liệu: số lượng ảnh, kích thước, màu sắc, độ sáng và ảnh trùng lặp.
@@ -167,7 +168,7 @@ Kết quả gồm cả 9 loại, xếp từ độ tin cậy cao xuống thấp (
 
 - "Rác khác" là loại khó nhất (F1 0,55), hay bị nhầm với nhựa và kim loại vì gồm nhiều món không giống nhau.
 - Mô hình vẫn còn quá khớp: đúng 96% trên tập huấn luyện và 76% trên tập kiểm định.
-- Mô hình có phần dựa vào khung và nền ảnh, nên kết quả với ảnh chụp thực tế có thể thấp hơn. Nên chụp một món trên nền trơn và đủ sáng.
+- Mô hình có phần dựa vào khung và nền ảnh, nên kết quả với ảnh chụp thực tế có thể thấp hơn. Nên chụp một món trên nền trơn, đủ sáng, và để món đồ gần đầy khung ngắm.
 - Tập kiểm tra vẫn có thể còn vài món được chụp nhiều lần ở cả tập huấn luyện, vì ảnh trùng được dò bán tự động.
 
 ## Nguồn dữ liệu và giấy phép
